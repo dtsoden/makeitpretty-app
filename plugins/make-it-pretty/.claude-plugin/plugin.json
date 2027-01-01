@@ -18,5 +18,9 @@
     "tailwind",
     "react"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "Make It Pretty",
+  "privacyPolicyUrl": "https://makeitpretty.app/privacy",
+  "supportUrl": "https://github.com/dtsoden/makeitpretty-app/issues",
+  "documentationUrl": "https://docs.makeitpretty.app/ai/other-apps"
 }
