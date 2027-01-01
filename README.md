@@ -14,6 +14,16 @@ Make It Pretty™ is a free design app for Windows and Mac. Describe what you wa
 
 Website: [makeitpretty.app](https://makeitpretty.app)
 
+## Use it from Claude Code
+
+Install the app (below), click **Connect** next to Claude Code in **Settings > AI > AI apps**, then add the plugin so Claude knows how to design in it:
+
+```
+/plugin install make-it-pretty --marketplace dtsoden/makeitpretty-app
+```
+
+Claude reads your brand and design rules before it draws, builds from your UI kit, places real photos and icons, checks the layout, and exports HTML, Tailwind or React. You watch it happen on the canvas and undo any step.
+
 ![A lawn care home page designed by AI in the Make It Pretty editor](images/hero-lawn-v2.webp)
 
 ## Download
@@ -34,7 +44,8 @@ Stars help other people find Make It Pretty. If it saves you time, click **Star*
 
 - **Your AI, unmetered.** No agent days, MCP call limits or image caps. You pay for the AI plan you already have, and nothing else.
 - **Works with the window closed.** The engine waits in your system tray or menu bar, so agents design without the app open and without a trip through anyone's cloud.
-- **Real pictures at no cost.** Pixabay photos, illustrations and vector art go straight into your designs, placed by you or your agent, with your own free key.
+- **Your rules, not the generic AI look.** Design profiles hold your brand, house rules and the design trends you chose to keep. Every AI change follows them.
+- **Real pictures at no cost.** Pixabay and Pexels photos, illustrations and vector art go straight into your designs, placed by you or your agent, with your own free keys.
 - **Bring your work with you.** Open Figma `.fig` files and pen.dev `.pen` files, or paste frames straight from Figma.
 - **From design to code.** Any frame becomes HTML with CSS or Tailwind, or a React component. Export PNG, SVG, PDF, JPEG or WebP.
 - **A full design tool.** Components and variables with light and dark modes, auto layout, a pen tool, icons, slides, shader fills, templates and style guides.
@@ -50,7 +61,7 @@ The AI tab signs in the way you already pay for AI: your Claude Pro or Max plan 
 
 ## Connect your coding agent
 
-In the app's AI tab, open Settings and choose Claude Code, Claude Desktop, Cursor, Codex or Gemini CLI. The app shows the exact change to that tool's settings and backs the file up first. Or add it by hand to any MCP client:
+In the app, open **Settings > AI > AI apps** and click **Connect** next to Claude Code, Claude Desktop, Cursor, Codex, Gemini CLI or OpenCode. The app shows the exact change to that tool's settings and backs the file up first. Or add it by hand to any MCP client:
 
 Windows
 

@@ -1,0 +1,22 @@
+{
+  "name": "make-it-pretty",
+  "version": "0.4.1",
+  "description": "Design screens, websites and slides in the free Make It Pretty app, following your own brand and design rules, then export real code.",
+  "author": {
+    "name": "David Soden",
+    "url": "https://makeitpretty.app"
+  },
+  "homepage": "https://makeitpretty.app",
+  "repository": "https://github.com/dtsoden/makeitpretty-app",
+  "license": "Proprietary",
+  "keywords": [
+    "design",
+    "ui",
+    "website",
+    "mcp",
+    "design-system",
+    "tailwind",
+    "react"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

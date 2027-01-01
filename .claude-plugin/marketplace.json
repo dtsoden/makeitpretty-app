@@ -1,0 +1,20 @@
+{
+  "name": "makeitpretty",
+  "owner": {
+    "name": "David Soden",
+    "url": "https://makeitpretty.app"
+  },
+  "metadata": {
+    "description": "Make It Pretty: a free desktop design app your coding agent designs in."
+  },
+  "plugins": [
+    {
+      "name": "make-it-pretty",
+      "source": "./plugins/make-it-pretty",
+      "description": "Design screens, websites and slides in the free Make It Pretty app, following your own brand and design rules, then export real code.",
+      "category": "design",
+      "homepage": "https://makeitpretty.app",
+      "keywords": ["design", "ui", "website", "mcp", "figma-alternative", "design-system"]
+    }
+  ]
+}
