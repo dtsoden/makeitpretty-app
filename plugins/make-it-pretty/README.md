@@ -4,15 +4,13 @@ This plugin teaches Claude to design in [Make It Pretty](https://makeitpretty.ap
 
 ## Setup
 
-1. Download Make It Pretty free from [makeitpretty.app](https://makeitpretty.app). No account.
-2. In the app, open **Settings > AI > AI apps** and click **Connect** next to Claude Code or Claude Desktop. The app shows the exact change and backs up the settings file first.
-3. Install this plugin:
+This plugin needs the free Make It Pretty app for Windows or Mac, from [makeitpretty.app](https://makeitpretty.app). Setup: [docs.makeitpretty.app](https://docs.makeitpretty.app/ai/other-apps/).
 
-   ```
-   /plugin install make-it-pretty --marketplace dtsoden/makeitpretty-app
-   ```
+Install the plugin:
 
-4. Start a new Claude Code session.
+```
+/plugin install make-it-pretty --marketplace dtsoden/makeitpretty-app
+```
 
 ## Use
 

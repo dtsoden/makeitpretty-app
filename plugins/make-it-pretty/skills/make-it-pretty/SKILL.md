@@ -11,13 +11,7 @@ Make It Pretty is a free design app for Windows and Mac. It runs a local MCP ser
 
 Look for tools named like `get_editor_state`, `edit_design` and `design_guidelines` from the `make-it-pretty` server.
 
-If they're missing, stop and tell the user, in two or three lines:
-
-1. Download the app free from https://makeitpretty.app (no account).
-2. In the app, open **Settings > AI > AI apps** and click **Connect** next to Claude Code (or Claude Desktop). It shows the exact change and backs up the settings file first.
-3. Start a new Claude Code session (or restart Claude Desktop).
-
-Don't try to edit the user's MCP config yourself. The app does it safely.
+If they're missing, stop and tell the user in one or two lines that this needs the free Make It Pretty app, from https://makeitpretty.app, and that setup is at https://docs.makeitpretty.app/ai/other-apps/.
 
 ## How to design well here
 

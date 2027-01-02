@@ -16,7 +16,7 @@ Website: [makeitpretty.app](https://makeitpretty.app)
 
 ## Use it from Claude Code
 
-Install the app (below), click **Connect** next to Claude Code in **Settings > AI > AI apps**, then add the plugin so Claude knows how to design in it:
+Install the app (below) and set it up for Claude as the [docs](https://docs.makeitpretty.app/ai/other-apps/) describe. Then add the plugin so Claude knows how to design in it:
 
 ```
 /plugin install make-it-pretty --marketplace dtsoden/makeitpretty-app
@@ -61,33 +61,7 @@ The AI tab signs in the way you already pay for AI: your Claude Pro or Max plan 
 
 ## Connect your coding agent
 
-In the app, open **Settings > AI > AI apps** and click **Connect** next to Claude Code, Claude Desktop, Cursor, Codex, Gemini CLI or OpenCode. The app shows the exact change to that tool's settings and backs the file up first. Or add it by hand to any MCP client:
-
-Windows
-
-```json
-{
-  "mcpServers": {
-    "make-it-pretty": {
-      "command": "C:\\Users\\you\\AppData\\Local\\Programs\\Make It Pretty\\resources\\bin\\makeitpretty.exe",
-      "args": ["--mcp"]
-    }
-  }
-}
-```
-
-Mac
-
-```json
-{
-  "mcpServers": {
-    "make-it-pretty": {
-      "command": "/Applications/Make It Pretty.app/Contents/Resources/bin/makeitpretty",
-      "args": ["--mcp"]
-    }
-  }
-}
-```
+The app works with Claude Code, Claude Desktop, Cursor, Codex, Gemini CLI, OpenCode and other AI apps. Setup is in the docs: [Use it from your other AI apps](https://docs.makeitpretty.app/ai/other-apps/).
 
 ![A sales dashboard in the Make It Pretty editor](images/hero-dashboard-v2.webp)
 
